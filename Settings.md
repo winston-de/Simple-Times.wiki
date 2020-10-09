@@ -1,0 +1,1 @@
+This page tells you the options of each setting.
